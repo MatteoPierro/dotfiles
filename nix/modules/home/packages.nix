@@ -90,7 +90,7 @@
     watch
     wget
     wezterm
-    jetbrains.rust-rover
+    rust-rover
     yamllint
     yazi
     zoxide

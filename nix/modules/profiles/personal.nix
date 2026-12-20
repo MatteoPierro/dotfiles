@@ -16,7 +16,7 @@
     exercism
     gradle
     jdk
-    jetbrains.webstorm
+    webstorm
     maven
     nmap
     nushell
