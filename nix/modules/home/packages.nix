@@ -6,7 +6,7 @@
     autoconf
     automake
     autossh
-    avrdude
+    # avrdude
     awscli2
     bat
     black
@@ -89,7 +89,7 @@
     vscode
     watch
     wget
-    wezterm
+    # wezterm
     rust-rover
     yamllint
     yazi

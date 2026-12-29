@@ -19,6 +19,7 @@
       "notion"
       "tableplus"
       "vorssaint"
+      "wezterm"
     ];
   };
 }
