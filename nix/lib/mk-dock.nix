@@ -14,7 +14,7 @@ in
 {
   system.defaults.dock.persistent-apps = [
     "${homeManagerApps}/${browser}.app"
-    "${homeManagerApps}/WezTerm.app"
+    "${homeManagerApps}/Herdr.app"
     "${homeManagerApps}/Visual Studio Code.app"
     "/System/Applications/Music.app"
     passwordManagerPath

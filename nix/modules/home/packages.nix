@@ -44,6 +44,7 @@
     gnupg
     google-chrome
     guile
+    herdr-desktop
     htop
     httpie
     ipcalc
