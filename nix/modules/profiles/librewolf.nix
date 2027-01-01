@@ -14,6 +14,8 @@
         "privacy.clearOnShutdown.sessions" = false;
         "privacy.clearOnShutdown.offlineApps" = false;
         "privacy.clearOnShutdown_v2.cookiesAndStorage" = false;
+
+        "privacy.resistFingerprinting.exemptedDomains" = "*.youtube.com,*.youtu.be";
       };
 
       search = {
